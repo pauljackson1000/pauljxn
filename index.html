@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paul JXN – The Best Christmas Album ..... EVER!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --black: #000000;
+  --gold: #d4af37;
+  --gold-light: #e8d5a3;
+  --cream: #f5f0e6;
+  --red: #c41e3a;
+  --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--black);
+  color: var(--cream);
+  line-height: 1.7;
+  font-weight: 300;
+  letter-spacing: 0.2px;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+/* Navigation */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  padding: 0.75rem 2rem;
+  border-bottom: 1px solid rgba(232, 213, 163, 0.25);
+}
+
+nav .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo img {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+nav a:hover { color: var(--gold); }
+
+/* About (now first) */
+.about {
+  padding: 7rem 2rem 5rem;
+  background: var(--black);
+}
+
+.about .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) 1.5fr;
+  grid-template-areas: "portrait text";
+  gap: 4rem;
+  align-items: center;
+}
+
+.portrait-wrap {
+  grid-area: portrait;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.portrait-wrap .logo-above {
+  height: 80px;
+  width: auto;
+  display: block;
+}
+
+.portrait {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 8px;
+  filter: grayscale(100%);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.about-text {
+  grid-area: text;
+  text-align: center;
+}
+
+.about-text .logo-heading {
+  height: 90px;
+  width: auto;
+  margin: 0 auto 1.5rem;
+  display: block;
+}
+
+.about-text h2 {
+  font-size: 2.8rem;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+}
+
+.about-text p {
+  font-size: 1.05rem;
+  margin-bottom: 1.2rem;
+  color: var(--cream);
+  opacity: 0.95;
+}
+
+.coming-soon {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-left: 3px solid var(--gold);
+  background: rgba(212, 175, 55, 0.08);
+  text-align: left;
+}
+
+.coming-soon strong {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+}
+
+/* Hero / Album (now second) */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 2rem 4rem;
+  background: var(--black);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at 30% 50%, rgba(212, 175, 55, 0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) 1fr;
+  grid-template-areas: "cover text";
+  gap: 4rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.album-cover {
+  grid-area: cover;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 12px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  justify-self: center;
+}
+
+.hero-text {
+  grid-area: text;
+  text-align: center;
+}
+
+.hero-text .logo-heading {
+  height: 110px;
+  width: auto;
+  margin: 0 auto 0.5rem;
+  display: block;
+}
+
+.hero-text h1 span {
+  display: block;
+  color: var(--red);
+  font-size: 3.2rem;
+  margin-top: 0.25rem;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.hero-text .album-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-style: italic;
+  color: var(--cream);
+  margin: 1.5rem 0 2rem;
+  letter-spacing: 1px;
+}
+
+.streaming-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.8rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: all 0.3s;
+  border: 1px solid transparent;
+}
+
+.btn-spotify,
+.btn-apple,
+.btn-youtube,
+.btn-amazon {
+  background: var(--gold);
+  color: #000000;
+  font-weight: 500;
+}
+
+.btn-spotify:hover,
+.btn-apple:hover,
+.btn-youtube:hover,
+.btn-amazon:hover {
+  background: #c9a227;
+  color: #000;
+}
+
+.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.4); }
+
+/* Social & Footer */
+.social {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: var(--black);
+}
+
+.social h2 {
+  font-size: 2.2rem;
+  color: var(--gold);
+  margin-bottom: 2rem;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  color: var(--cream);
+  text-decoration: none;
+  padding: 0.8rem 1.8rem;
+  border: 2.5px solid var(--gold);
+  border-radius: 50px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  transition: all 0.3s;
+}
+
+.social-links a:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+footer {
+  padding: 2rem;
+  text-align: center;
+  background: var(--black);
+  color: var(--cream);
+  opacity: 0.7;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+footer img {
+  height: 28px;
+  width: auto;
+  vertical-align: middle;
+  margin-right: 0.5rem;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .about .container,
+  .hero-content {
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .about .container {
+    grid-template-columns: 1fr;
+    grid-template-areas: "portrait" "text";
+    text-align: center;
+    gap: 2.5rem;
+  }
+  .hero-content {
+    grid-template-columns: 1fr;
+    grid-template-areas: "cover" "text";
+    text-align: center;
+    gap: 2.5rem;
+  }
+  .hero-text h1 span { font-size: 2.4rem; }
+  .album-cover, .portrait { max-width: 320px; }
+  .hero-text .logo-heading { height: 80px; }
+  .about-text .logo-heading { height: 70px; }
+  .portrait-wrap .logo-above { height: 64px; }
+  nav .logo img { height: 40px; }
+  nav ul { gap: 1rem; font-size: 0.8rem; }
+  .coming-soon { text-align: center; }
+}
+
+@media (max-width: 480px) {
+  nav { padding: 0.6rem 1rem; }
+  .about, .hero, .social { padding-left: 1rem; padding-right: 1rem; }
+  .streaming-buttons { flex-direction: column; align-items: center; }
+  .btn { width: 100%; max-width: 280px; justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo"><img src="logo.jpg" alt="Paul JXN"></div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#listen">Listen</a></li>
+      <li><a href="#social">Connect</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="portrait-wrap">
+      <img src="logo.jpg" alt="Paul JXN" class="logo-above">
+      <img src="paul-portrait.jpg" alt="Paul JXN" class="portrait">
+    </div>
+    <div class="about-text">
+      <img src="logo.jpg" alt="Paul JXN" class="logo-heading">
+      <p>Independent music artist who released holiday and seasonal tracks and an album in 2026. Known for his album release <em>The Best Christmas Album ..... EVER!</em></p>
+      <p>A classy, modern take on the season’s most beloved music — crafted for listeners who appreciate elegance as much as festive spirit.</p>
+      <div class="coming-soon">
+        <strong>New Album — October 2027</strong><br>
+        The next chapter is already in motion. Stay connected for updates.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero" id="listen">
+  <div class="hero-content">
+    <img src="album-cover.png" alt="The Best Christmas Album ..... EVER! album cover" class="album-cover">
+    <div class="hero-text">
+      <img src="logo.jpg" alt="Paul JXN" class="logo-heading">
+      <span>Christmas</span>
+      <p class="album-title">The Best Christmas Album ..... EVER!</p>
+      <p>Out now on all major streaming platforms.</p>
+      <div class="streaming-buttons">
+        <a href="https://open.spotify.com/artist/31xnOJwL9Rhm2CmjpnnpOC?si=5e1b7c232b784d31" target="_blank" class="btn btn-spotify">Spotify</a>
+        <a href="https://music.apple.com/us/artist/paul-jxn/6838390707" target="_blank" class="btn btn-apple">Apple Music</a>
+        <a href="https://www.youtube.com/channel/UCKSKj0oXsApuWZF9x2I8zmQ" target="_blank" class="btn btn-youtube">YouTube</a>
+        <a href="https://music.amazon.co.uk/artists/B0HSP949TY" target="_blank" class="btn btn-amazon">Amazon Music</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="social" id="social">
+  <h2>Connect</h2>
+  <div class="social-links">
+    <a href="https://www.facebook.com/PaulJXN/" target="_blank">Facebook</a>
+    <a href="https://www.instagram.com/pauljxn1/" target="_blank">Instagram</a>
+    <a href="https://www.youtube.com/channel/UCKSKj0oXsApuWZF9x2I8zmQ" target="_blank">YouTube</a>
+  </div>
+</section>
+
+<footer>
+  <img src="logo.jpg" alt="Paul JXN"> © 2026 · pauljxn.com
+</footer>
+
+</body>
+</html>
