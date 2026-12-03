@@ -41,20 +41,21 @@ nav {
   background: rgba(0, 0, 0, 0.92);
   backdrop-filter: blur(10px);
   z-index: 1000;
-  padding: 0.75rem 2rem;
-  border-bottom: 1px solid rgba(232, 213, 163, 0.25);
+  padding: 1rem 2rem 0.75rem;
+  border-bottom: none;
 }
 
 nav .container {
   max-width: 1200px;
   margin: 0 auto;
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
+  gap: 1rem;
 }
 
 nav .logo img {
-  height: 52px;
+  height: 174px;
   width: auto;
   display: block;
 }
@@ -62,23 +63,30 @@ nav .logo img {
 nav ul {
   display: flex;
   list-style: none;
-  gap: 2rem;
+  gap: 1rem;
+  justify-content: center;
 }
 
 nav a {
   color: var(--cream);
   text-decoration: none;
-  font-size: 0.9rem;
+  padding: 0.55rem 1.4rem;
+  border: 2.5px solid var(--gold);
+  border-radius: 50px;
   letter-spacing: 1px;
   text-transform: uppercase;
-  transition: color 0.3s;
+  font-size: 0.8rem;
+  transition: all 0.3s;
 }
 
-nav a:hover { color: var(--gold); }
+nav a:hover {
+  background: var(--gold);
+  color: var(--black);
+}
 
 /* About (now first) */
 .about {
-  padding: 7rem 2rem 5rem;
+  padding: 9rem 2rem 5rem;
   background: var(--black);
 }
 
@@ -140,11 +148,13 @@ nav a:hover { color: var(--gold); }
 }
 
 .coming-soon {
-  margin-top: 2rem;
-  padding: 1.5rem;
-  border-left: 3px solid var(--gold);
-  background: rgba(212, 175, 55, 0.08);
-  text-align: left;
+  margin: 2rem auto 0;
+  padding: 1.2rem 1.8rem;
+  border: 2.5px solid var(--gold);
+  border-radius: 50px;
+  background: transparent;
+  text-align: center;
+  max-width: 520px;
 }
 
 .coming-soon strong {
@@ -155,11 +165,10 @@ nav a:hover { color: var(--gold); }
 
 /* Hero / Album (now second) */
 .hero {
-  min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 6rem 2rem 4rem;
+  padding: 4rem 2rem 2rem;
   background: var(--black);
   position: relative;
   overflow: hidden;
@@ -169,7 +178,7 @@ nav a:hover { color: var(--gold); }
   content: '';
   position: absolute;
   top: 0; left: 0; right: 0; bottom: 0;
-  background: radial-gradient(circle at 30% 50%, rgba(212, 175, 55, 0.06) 0%, transparent 50%);
+  background: transparent;
   pointer-events: none;
 }
 
@@ -268,7 +277,7 @@ nav a:hover { color: var(--gold); }
 
 /* Social & Footer */
 .social {
-  padding: 5rem 2rem;
+  padding: 2rem 2rem 5rem;
   text-align: center;
   background: var(--black);
 }
@@ -347,8 +356,9 @@ footer img {
   .hero-text .logo-heading { height: 80px; }
   .about-text .logo-heading { height: 70px; }
   .portrait-wrap .logo-above { height: 64px; }
-  nav .logo img { height: 40px; }
-  nav ul { gap: 1rem; font-size: 0.8rem; }
+  nav .logo img { height: 120px; }
+  nav ul { gap: 0.6rem; }
+  nav a { padding: 0.45rem 1rem; font-size: 0.72rem; }
   .coming-soon { text-align: center; }
 }
 
@@ -376,13 +386,12 @@ footer img {
 <section class="about" id="about">
   <div class="container">
     <div class="portrait-wrap">
-      <img src="logo.jpg" alt="Paul JXN" class="logo-above">
       <img src="paul-portrait.jpg" alt="Paul JXN" class="portrait">
     </div>
     <div class="about-text">
       <img src="logo.jpg" alt="Paul JXN" class="logo-heading">
       <p>Independent music artist who released holiday and seasonal tracks and an album in 2026. Known for his album release <em>The Best Christmas Album ..... EVER!</em></p>
-      <p>A classy, modern take on the season’s most beloved music — crafted for listeners who appreciate elegance as much as festive spirit.</p>
+      <p>A new take on the season’s most loved music, to get you in the mood for the festive season.</p>
       <div class="coming-soon">
         <strong>New Album — October 2027</strong><br>
         The next chapter is already in motion. Stay connected for updates.
@@ -396,7 +405,6 @@ footer img {
     <img src="album-cover.png" alt="The Best Christmas Album ..... EVER! album cover" class="album-cover">
     <div class="hero-text">
       <img src="logo.jpg" alt="Paul JXN" class="logo-heading">
-      <span>Christmas</span>
       <p class="album-title">The Best Christmas Album ..... EVER!</p>
       <p>Out now on all major streaming platforms.</p>
       <div class="streaming-buttons">
@@ -415,6 +423,7 @@ footer img {
     <a href="https://www.facebook.com/PaulJXN/" target="_blank">Facebook</a>
     <a href="https://www.instagram.com/pauljxn1/" target="_blank">Instagram</a>
     <a href="https://www.youtube.com/channel/UCKSKj0oXsApuWZF9x2I8zmQ" target="_blank">YouTube</a>
+    <a href="mailto:info@pauljxn.com">Email</a>
   </div>
 </section>
 
